@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins (Strich 12, runde Enden) -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#34d399" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Gate 2: Kennlinie mit Knick (Threshold) - unten steil, oben gerade -->
+    <path d="M100 200 L118 132 L196 60"/>
+    <!-- Grundlinie: Pegel -->
+    <path d="M60 200 H196"/>
+  </g>
+</svg>
